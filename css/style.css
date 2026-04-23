@@ -5,7 +5,7 @@
 }
 
 :root {
-    --primary-color: #f1dcc1c2;
+    --primary-color: #f1dcc187;
     --solid-color: #f1dcc1;
     --primary-color-font: black;
     --secondary-color-font: #69c0e4;
@@ -149,6 +149,7 @@ main {
     flex-wrap: wrap;
     gap: 20px;
     align-items: normal;
+    background-color: var(--primary-color);
 
     & article {
         background-color: #ffffff;
